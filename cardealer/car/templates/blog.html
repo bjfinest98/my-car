@@ -1,0 +1,166 @@
+{% extends "base.html" %}
+{% load static %}
+ {% block content %}
+
+
+    <!-- Page Content -->
+    <div class="page-heading about-heading header-text" style="background-image: url(assets/images/heading-6-1920x500.jpg);">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="text-content">
+              <h4>“Where Dreams Meet the Road – Vroom Car.”</h4>
+              <h2>Blog</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="products">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-8">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-1-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">Mercedes-Benz S-Class (S580 4MATIC)
+
+Price: $120,000
+Mileage: 18,000 km
+Transmission: Automatic – 9-Speed
+Fuel Type: Petrol / Mild Hybrid</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-2-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">Maserati Ghibli Trofeo
+
+Price: $110,000
+Mileage: 20,000 km
+Transmission: Automatic – 8-Speed
+Fuel Type: Petrol</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-3-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">“Ferrari 488 GTB
+
+Price: $280,000
+Mileage: 9,500 km
+Transmission: Automatic – 7-Speed F1 Dual Clutch
+Fuel Type: Petrol</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-4-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">Dodge Challenger SRT Hellcat
+
+Price: $95,000
+Mileage: 15,000 km
+Transmission: Manual – 6-Speed (Available in Auto too)
+Fuel Type: Petrol</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-5-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">Dodge Challenger SRT Hellcat
+
+Price: $95,000
+Mileage: 15,000 km
+Transmission: Manual – 6-Speed (Available in Auto too)
+Fuel Type: Petrol</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="service-item">
+                  <a href="{% url "blogdetails" %}" class="services-item-image"><img src="{% static 'assets/images/blog-6-370x270.jpg' %}" class="img-fluid" alt=""></a>
+
+                  <div class="down-content">
+                    <h4><a href="{% url "blogdetails" %}">Lamborghini Huracán EVO
+
+Price: $260,000
+Mileage: 12,000 km
+Transmission: Automatic – 7-Speed Dual Clutch
+Fuel Type: Petrol
+
+</a></h4>
+
+                    <p style="margin: 0;"> John Doe &nbsp;&nbsp;|&nbsp;&nbsp; 12/06/2020 10:30 &nbsp;&nbsp;|&nbsp;&nbsp; 114</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-12">
+                <ul class="pages">
+                  <li><a href="#">1</a></li>
+                  <li class="active"><a href="{% url "cars" %}">2</a></li>
+                  <li><a href="{% url "about" %}">3</a></li>
+                  <li><a href="{% url "blogdetails" %}">4</a></li>
+                  <li><a href="{% url "blogdetails" %}"><i class="fa fa-angle-double-right"></i></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="contact-form">
+              <div class="form-group">
+                <h5>Blog Search</h5>
+              </div>
+
+              <div class="row">
+                <div class="col-8">
+                  <input type="text" class="form-control" placeholder="Search" aria-label="Search" aria-describedby="basic-addon2">
+                </div>
+
+                <div class="col-4">
+                  <button class="filled-button" type="button">Go</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <h5></h5>
+            </div>
+
+            <p><a href="{% url "blogdetails" %}">“Easily search vehicles — whether you’re looking for luxury, sport, or family cars, we’ll help you find the perfect match.”</a></p>
+            <p><a href="{% url "blogdetails" %}">“Easily search vehicles — whether you’re looking for luxury, sport, or family cars, we’ll help you find the perfect match.”</a></p>
+            <p><a href="{% url "blogdetails" %}">“Easily search vehicles — whether you’re looking for luxury, sport, or family cars, we’ll help you find the perfect match.”</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {% endblock %}
